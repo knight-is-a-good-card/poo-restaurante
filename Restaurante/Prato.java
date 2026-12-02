@@ -1,5 +1,3 @@
-package Restaurante;
-
 public class Prato {
     private String nome;
     private double preco;

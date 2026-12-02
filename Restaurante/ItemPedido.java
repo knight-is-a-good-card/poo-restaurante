@@ -1,5 +1,3 @@
-package Restaurante;
-
 public class ItemPedido {
  
     private Prato prato;

@@ -1,5 +1,3 @@
-package Restaurante;
-
 public class PedidoEntrega extends Pedido {
 
     @Override
